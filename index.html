@@ -1,0 +1,116 @@
+<!doctype html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sherpa · Privacy</title>
+<style>
+  :root { --bg: #ffffff; --fg: #1d2420; --muted: #5b655f; --accent: #2e6b4a; --line: #dde3df; }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg: #121614; --fg: #e4e9e6; --muted: #a2ada7; --accent: #7cc39c; --line: #2a322e; }
+  }
+  body { background: var(--bg); color: var(--fg); margin: 0; font: 16px/1.6 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
+  main { max-width: 760px; margin: 0 auto; padding: 32px 16px 64px; }
+  h1 { font-size: 1.8rem; margin: 0 0 4px; }
+  h2 { font-size: 1.2rem; margin: 32px 0 8px; color: var(--accent); }
+  p, li { color: var(--fg); }
+  .meta { color: var(--muted); margin: 0 0 24px; }
+  table { width: 100%; border-collapse: collapse; font-size: .95rem; }
+  th, td { text-align: left; vertical-align: top; padding: 8px 8px 8px 0; border-bottom: 1px solid var(--line); }
+  th { color: var(--muted); font-weight: 600; }
+  a { color: var(--accent); }
+  code { font-size: .9em; }
+</style>
+</head>
+<body>
+<main>
+<h1>Informativa sulla privacy di Sherpa</h1>
+<p class="meta">App Android “Sherpa” (com.dadainc.sherpa) · aggiornata il 9 dicembre 2026 · <a href="en/" hreflang="en" lang="en">English</a></p>
+
+<p>Sherpa è un'app gratuita per l'escursionismo, senza pubblicità e senza account. È pensata per tenere i tuoi dati sul telefono:
+non c'è un server di Sherpa che raccoglie posizioni, tracce o statistiche d'uso, e l'app non contiene strumenti di analisi o di tracciamento.
+Questa pagina spiega quali dati usa l'app, dove vanno e come puoi controllarli.</p>
+
+<h2>Titolare e contatti</h2>
+<p>Titolare del trattamento: <strong>Davide Dall'Ara</strong>, sviluppatore di Sherpa.<br>
+Per qualsiasi domanda o richiesta sui tuoi dati: <a href="mailto:dadainc.android@gmail.com">dadainc.android@gmail.com</a>.</p>
+
+<h2>Dati che restano sul telefono</h2>
+<ul>
+  <li><strong>Posizione</strong>: serve per mostrarti sulla mappa, registrare le tracce, seguire un percorso e le funzioni di sicurezza.
+    L'app la usa solo mentre è aperta o mentre è attiva una registrazione o una funzione di sicurezza (con una notifica sempre visibile).
+    Non chiede la posizione in background.</li>
+  <li><strong>Tracce, percorsi, statistiche, attrezzatura e impostazioni</strong>: salvati nella memoria interna dell'app.</li>
+  <li><strong>Contatti d'emergenza</strong>: nome e numero che scegli tu, dalla rubrica (si legge solo il contatto selezionato, senza accesso al resto della rubrica) o scritti a mano.</li>
+  <li><strong>Mappe, quote e dati di routing scaricati</strong>: file pubblici salvati per l'uso senza rete.</li>
+</ul>
+<p>Se il backup di Android è attivo, tracce, percorsi e impostazioni (compresi i contatti d'emergenza) possono finire nel backup del tuo account Google,
+gestito da Google secondo le sue regole. Puoi anche esportare un file di backup a mano: decidi tu dove salvarlo.</p>
+
+<h2>Dati inviati a servizi esterni</h2>
+<p>Con la rete attiva, l'app scarica mappe e informazioni da servizi pubblici. Ogni richiesta, come per qualsiasi sito web, rivela al servizio il tuo
+indirizzo IP e l'app (“Sherpa”). Le richieste contengono solo la zona interessata, mai il tuo nome, i contatti o le tracce.</p>
+<table>
+  <tr><th>Servizio</th><th>Per cosa</th><th>Cosa riceve</th></tr>
+  <tr><td>OpenStreetMap, OpenTopoMap, CyclOSM (OpenStreetMap France), Waymarked Trails</td><td>Riquadri della mappa e dei sentieri</td><td>La zona della mappa che guardi</td></tr>
+  <tr><td>Amazon Web Services (Terrain Tiles)</td><td>Quote del terreno (DEM)</td><td>La zona richiesta</td></tr>
+  <tr><td>OpenAndroMaps (mirror GWDG)</td><td>Mappe offline di intere regioni</td><td>La regione scelta</td></tr>
+  <tr><td>BRouter (brouter.de)</td><td>Calcolo e dati per i percorsi</td><td>Punti di partenza, arrivo e intermedi del percorso</td></tr>
+  <tr><td>Photon (Komoot)</td><td>Ricerca di luoghi e nome del luogo di un punto</td><td>Il testo cercato o le coordinate del punto</td></tr>
+  <tr><td>Open-Meteo</td><td>Meteo</td><td>La posizione, arrotondata a circa 10 m, solo se il meteo è attivo</td></tr>
+  <tr><td>MeteoAlarm, EAWS / avalanche.report</td><td>Allerte meteo e bollettini valanghe</td><td>Richieste per paese o regione, senza la tua posizione</td></tr>
+  <tr><td>Google Play Services</td><td>Calcolo della posizione (Fused Location Provider)</td><td>Gestito da Google secondo le impostazioni di localizzazione del telefono</td></tr>
+</table>
+
+<h2>Funzioni di sicurezza (SOS, invio automatico, timer)</h2>
+<p>Funzionano solo se le attivi tu.</p>
+<ul>
+  <li><strong>Telegram</strong>: i messaggi (con la tua posizione al momento dell'invio) passano dal server di inoltro di Sherpa, ospitato su Cloudflare,
+    che li consegna con il bot Sherpa ai contatti che hanno accettato il collegamento. Il testo dei messaggi non viene conservato.
+    Il server conserva solo un identificativo casuale della tua installazione, un'impronta (hash) della sua chiave segreta, il nome che hai scritto nell'app
+    e, per ogni contatto collegato, il suo identificativo di chat Telegram e il nome. Questi dati servono solo a recapitare i tuoi messaggi. I dati di un contatto vengono
+    cancellati quando lo rimuovi nell'app o quando il contatto scrive <code>/stop</code> al bot; identificativo, impronta e nome dell'installazione
+    restano finché non chiedi di cancellarli scrivendo a dadainc.android@gmail.com. Per limitare gli abusi il server conta anche gli invii dell'ultima ora,
+    un dato che si cancella da solo dopo 2 ore. Una volta consegnati, i messaggi sono gestiti da Telegram secondo le sue regole.</li>
+  <li><strong>SMS</strong>: l'app non invia SMS da sola. Per l'SOS apre la tua app dei messaggi con il testo e la posizione già scritti: decidi tu se inviarlo,
+    dalla tua SIM e alle condizioni del tuo operatore.</li>
+</ul>
+
+<h2>Segnalazione degli errori</h2>
+<p>Se l'app si chiude per un errore, al riavvio ti chiede se vuoi mandare un rapporto via email a dadainc.android@gmail.com. Il rapporto contiene versione dell'app,
+modello del telefono, versione di Android e i dettagli tecnici dell'errore, ma nessuna posizione o traccia. Parte solo se lo invii tu dalla tua app di posta,
+e puoi leggerlo prima di inviarlo. Le email ricevute servono solo a correggere l'errore e vengono cancellate quando non servono più.</p>
+
+<h2>Permessi richiesti</h2>
+<ul>
+  <li><strong>Posizione (precisa e approssimativa)</strong>: mappa, registrazione delle tracce, navigazione e messaggi di sicurezza.</li>
+  <li><strong>Notifiche</strong>: registrazione in corso, download, promemoria del timer di sicurezza.</li>
+  <li><strong>Sveglie e promemoria (allarmi esatti)</strong>: far scattare timer e invii di sicurezza all'ora giusta.</li>
+  <li><strong>Rete, servizi in primo piano, avvio al riavvio del telefono, vibrazione</strong>: download, registrazione a schermo spento, ripristino del timer, avvisi quando esci dal percorso.</li>
+</ul>
+
+<h2>Cosa non fa Sherpa</h2>
+<ul>
+  <li>Non vende, non cede e non condivide i tuoi dati per pubblicità o profilazione.</li>
+  <li>Non contiene pubblicità, strumenti di analisi o SDK di tracciamento.</li>
+  <li>Non richiede un account.</li>
+</ul>
+
+<h2>I tuoi diritti</h2>
+<p>I dati sul telefono sono sotto il tuo controllo: puoi eliminarli dall'app oppure cancellare i dati dell'app o disinstallarla dalle impostazioni di Android.
+Sul server di inoltro Telegram, i dati dei contatti si cancellano rimuovendoli nella pagina Sicurezza; per cancellare anche quelli dell'installazione scrivi all'indirizzo qui sotto. In base al Regolamento UE 2016/679 (GDPR) puoi chiedere
+accesso, rettifica o cancellazione dei dati che ti riguardano, opporti al trattamento e presentare reclamo al Garante per la protezione dei dati personali
+(<a href="https://www.garanteprivacy.it">garanteprivacy.it</a>). Scrivi a <a href="mailto:dadainc.android@gmail.com">dadainc.android@gmail.com</a>.</p>
+
+<h2>Minori</h2>
+<p>Sherpa non è destinata ai minori di 13 anni e non raccoglie consapevolmente dati che li riguardano.</p>
+
+<h2>Sicurezza e limiti</h2>
+<p>Le comunicazioni con i servizi esterni usano connessioni cifrate (HTTPS). Le funzioni di sicurezza dipendono da rete, campo e batteria e possono non funzionare:
+non sostituiscono i soccorsi. In emergenza chiama il <strong>112</strong>.</p>
+
+<h2>Modifiche</h2>
+<p>Se questa informativa cambia, la nuova versione viene pubblicata su questa pagina con la data di aggiornamento.</p>
+</main>
+</body>
+</html>

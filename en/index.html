@@ -1,0 +1,116 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sherpa · Privacy policy</title>
+<style>
+  :root { --bg: #ffffff; --fg: #1d2420; --muted: #5b655f; --accent: #2e6b4a; --line: #dde3df; }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg: #121614; --fg: #e4e9e6; --muted: #a2ada7; --accent: #7cc39c; --line: #2a322e; }
+  }
+  body { background: var(--bg); color: var(--fg); margin: 0; font: 16px/1.6 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
+  main { max-width: 760px; margin: 0 auto; padding: 32px 16px 64px; }
+  h1 { font-size: 1.8rem; margin: 0 0 4px; }
+  h2 { font-size: 1.2rem; margin: 32px 0 8px; color: var(--accent); }
+  p, li { color: var(--fg); }
+  .meta { color: var(--muted); margin: 0 0 24px; }
+  table { width: 100%; border-collapse: collapse; font-size: .95rem; }
+  th, td { text-align: left; vertical-align: top; padding: 8px 8px 8px 0; border-bottom: 1px solid var(--line); }
+  th { color: var(--muted); font-weight: 600; }
+  a { color: var(--accent); }
+  code { font-size: .9em; }
+</style>
+</head>
+<body>
+<main>
+<h1>Sherpa privacy policy</h1>
+<p class="meta">Android app “Sherpa” (com.dadainc.sherpa) · updated 9 December 2026 · <a href="../" hreflang="it" lang="it">Italiano</a></p>
+
+<p>Sherpa is a free hiking app, with no ads and no account. It is designed to keep your data on your phone:
+there is no Sherpa server collecting locations, tracks or usage statistics, and the app contains no analytics or tracking tools.
+This page explains what data the app uses, where it goes and how you can control it.</p>
+
+<h2>Controller and contact</h2>
+<p>Data controller: <strong>Davide Dall'Ara</strong>, developer of Sherpa.<br>
+For any question or request about your data: <a href="mailto:dadainc.android@gmail.com">dadainc.android@gmail.com</a>.</p>
+
+<h2>Data that stays on the phone</h2>
+<ul>
+  <li><strong>Location</strong>: used to show you on the map, record tracks, follow a route and for the safety features.
+    The app uses it only while it is open or while a recording or a safety feature is active (with an always-visible notification).
+    It does not request background location.</li>
+  <li><strong>Tracks, routes, statistics, gear and settings</strong>: saved in the app's internal storage.</li>
+  <li><strong>Emergency contacts</strong>: the name and number you choose, from your contacts (only the selected contact is read, with no access to the rest of your contacts) or typed in manually.</li>
+  <li><strong>Downloaded maps, elevation and routing data</strong>: public files saved for use without a network.</li>
+</ul>
+<p>If Android backup is turned on, tracks, routes and settings (including emergency contacts) may be included in your Google account backup,
+managed by Google under its own terms. You can also export a backup file manually: you decide where to save it.</p>
+
+<h2>Data sent to external services</h2>
+<p>With a network connection, the app downloads maps and information from public services. Each request, as with any website, reveals your
+IP address and the app (“Sherpa”) to the service. Requests contain only the area concerned, never your name, contacts or tracks.</p>
+<table>
+  <tr><th>Service</th><th>Purpose</th><th>What it receives</th></tr>
+  <tr><td>OpenStreetMap, OpenTopoMap, CyclOSM (OpenStreetMap France), Waymarked Trails</td><td>Map and trail tiles</td><td>The map area you are viewing</td></tr>
+  <tr><td>Amazon Web Services (Terrain Tiles)</td><td>Terrain elevation (DEM)</td><td>The requested area</td></tr>
+  <tr><td>OpenAndroMaps (GWDG mirror)</td><td>Offline maps of whole regions</td><td>The chosen region</td></tr>
+  <tr><td>BRouter (brouter.de)</td><td>Route calculation and routing data</td><td>The start, end and intermediate points of the route</td></tr>
+  <tr><td>Photon (Komoot)</td><td>Place search and the place name of a point</td><td>The search text or the point's coordinates</td></tr>
+  <tr><td>Open-Meteo</td><td>Weather</td><td>Your location, rounded to about 10 m, only if weather is turned on</td></tr>
+  <tr><td>MeteoAlarm, EAWS / avalanche.report</td><td>Weather warnings and avalanche bulletins</td><td>Requests by country or region, without your location</td></tr>
+  <tr><td>Google Play Services</td><td>Location calculation (Fused Location Provider)</td><td>Managed by Google according to the phone's location settings</td></tr>
+</table>
+
+<h2>Safety features (SOS, automatic sharing, timer)</h2>
+<p>They only work if you turn them on.</p>
+<ul>
+  <li><strong>Telegram</strong>: messages (with your location at the time of sending) go through the Sherpa relay server, hosted on Cloudflare,
+    which delivers them via the Sherpa bot to the contacts who accepted the link. The text of the messages is not stored.
+    The server stores only a random identifier of your installation, a fingerprint (hash) of its secret key, the name you entered in the app
+    and, for each linked contact, their Telegram chat identifier and name. This data is used only to deliver your messages. A contact's data is
+    deleted when you remove them in the app or when the contact sends <code>/stop</code> to the bot; the installation's identifier, fingerprint and name
+    are kept until you ask for their deletion by writing to dadainc.android@gmail.com. To limit abuse, the server also counts the messages sent in the last hour,
+    a figure that deletes itself after 2 hours. Once delivered, messages are handled by Telegram under its own terms.</li>
+  <li><strong>SMS</strong>: the app does not send SMS by itself. For SOS it opens your messaging app with the text and location already filled in: you decide whether to send it,
+    from your SIM and under your carrier's terms.</li>
+</ul>
+
+<h2>Error reports</h2>
+<p>If the app closes because of an error, on restart it asks whether you want to send a report by email to dadainc.android@gmail.com. The report contains the app version,
+phone model, Android version and the technical details of the error, but no location or tracks. It is sent only if you send it from your email app,
+and you can read it before sending. Emails received are used only to fix the error and are deleted when no longer needed.</p>
+
+<h2>Permissions requested</h2>
+<ul>
+  <li><strong>Location (precise and approximate)</strong>: map, track recording, navigation and safety messages.</li>
+  <li><strong>Notifications</strong>: recording in progress, downloads, safety timer reminders.</li>
+  <li><strong>Alarms and reminders (exact alarms)</strong>: triggering safety timers and messages at the right time.</li>
+  <li><strong>Network, foreground services, start on phone reboot, vibration</strong>: downloads, recording with the screen off, restoring the timer, alerts when you leave the route.</li>
+</ul>
+
+<h2>What Sherpa does not do</h2>
+<ul>
+  <li>It does not sell, transfer or share your data for advertising or profiling.</li>
+  <li>It contains no ads, analytics tools or tracking SDKs.</li>
+  <li>It does not require an account.</li>
+</ul>
+
+<h2>Your rights</h2>
+<p>The data on your phone is under your control: you can delete it in the app, or clear the app's data or uninstall it from Android settings.
+On the Telegram relay server, contacts' data is deleted by removing them on the Safety page; to also delete the installation's data, write to the address below. Under EU Regulation 2016/679 (GDPR) you can request
+access to, rectification or erasure of your data, object to processing and lodge a complaint with the Italian Data Protection Authority
+(<a href="https://www.garanteprivacy.it">garanteprivacy.it</a>) or the supervisory authority of your country. Write to <a href="mailto:dadainc.android@gmail.com">dadainc.android@gmail.com</a>.</p>
+
+<h2>Children</h2>
+<p>Sherpa is not intended for children under 13 and does not knowingly collect data about them.</p>
+
+<h2>Security and limits</h2>
+<p>Communications with external services use encrypted connections (HTTPS). The safety features depend on network, signal and battery and may not work:
+they are not a substitute for rescue services. In an emergency call <strong>112</strong>.</p>
+
+<h2>Changes</h2>
+<p>If this policy changes, the new version is published on this page with the update date.</p>
+</main>
+</body>
+</html>
