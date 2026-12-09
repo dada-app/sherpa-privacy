@@ -28,7 +28,8 @@
 <p class="meta">App Android “Sherpa” (com.dadainc.sherpa) · aggiornata il 9 dicembre 2026 · <a href="en/" hreflang="en" lang="en">English</a></p>
 
 <p>Sherpa è un'app gratuita per l'escursionismo, senza pubblicità e senza account. È pensata per tenere i tuoi dati sul telefono:
-non c'è un server di Sherpa che raccoglie posizioni, tracce o statistiche d'uso, e l'app non contiene strumenti di analisi o di tracciamento.
+non c'è un server di Sherpa che raccoglie posizioni o tracce, e l'app non contiene pubblicità né strumenti di tracciamento pubblicitario.
+Le uniche statistiche d'uso, anonime, partono solo se acconsenti (vedi sotto).
 Questa pagina spiega quali dati usa l'app, dove vanno e come puoi controllarli.</p>
 
 <h2>Titolare e contatti</h2>
@@ -59,8 +60,26 @@ indirizzo IP e l'app (“Sherpa”). Le richieste contengono solo la zona intere
   <tr><td>Photon (Komoot)</td><td>Ricerca di luoghi e nome del luogo di un punto</td><td>Il testo cercato o le coordinate del punto</td></tr>
   <tr><td>Open-Meteo</td><td>Meteo</td><td>La posizione, arrotondata a circa 10 m, solo se il meteo è attivo</td></tr>
   <tr><td>MeteoAlarm, EAWS / avalanche.report</td><td>Allerte meteo e bollettini valanghe</td><td>Richieste per paese o regione, senza la tua posizione</td></tr>
+  <tr><td>Google Analytics for Firebase</td><td>Statistiche d'uso, solo con il tuo consenso</td><td>Le funzioni usate e i dati tecnici descritti sopra, mai la posizione</td></tr>
   <tr><td>Google Play Services</td><td>Calcolo della posizione (Fused Location Provider)</td><td>Gestito da Google secondo le impostazioni di localizzazione del telefono</td></tr>
 </table>
+
+<h2>Statistiche d'uso (Google Analytics for Firebase)</h2>
+<p>Alla prima apertura l'app chiede se può raccogliere statistiche d'uso anonime. <strong>Se non acconsenti, non parte nulla.</strong>
+Se acconsenti, l'app invia a Google Analytics for Firebase (Google Ireland Ltd.):</p>
+<ul>
+  <li>quali pagine apri e quali funzioni usi: avvio e fine di una registrazione, misura, salvataggio e navigazione di un percorso, import e condivisione di GPX e immagini,
+    download di dati offline (tipo e regione OpenAndroMaps), ricerca di luoghi (solo il fatto che cerchi, non il testo), stile della mappa,
+    attivazione di SOS, timer e invio automatico, creazione di un backup;</li>
+  <li>dati tecnici raccolti da Firebase: un identificativo casuale dell'installazione, modello del telefono, versione di Android e dell'app, lingua, paese
+    ricavato dall'indirizzo IP, durata e numero delle sessioni.</li>
+</ul>
+<p>Non vengono mai inviati posizione, tracce, percorsi, nomi dei luoghi, testi cercati, contatti o messaggi. L'ID pubblicità del telefono non viene raccolto
+e il consenso a usi pubblicitari è sempre negato. Base giuridica: il tuo consenso (art. 6.1.a GDPR). I dati servono solo a capire quali funzioni
+sono usate e a migliorare l'app; Google li conserva secondo le impostazioni del progetto (al massimo 14 mesi) e può trattarli anche fuori dall'UE
+con le garanzie previste dal GDPR. Puoi revocare il consenso quando vuoi da Informazioni → Interfaccia → “Statistiche d'uso anonime”:
+la raccolta si ferma e i dati non ancora inviati vengono cancellati dal telefono.
+Informativa di Google: <a href="https://policies.google.com/privacy">policies.google.com/privacy</a>.</p>
 
 <h2>Funzioni di sicurezza (SOS, invio automatico, timer)</h2>
 <p>Funzionano solo se le attivi tu.</p>
@@ -92,13 +111,13 @@ e puoi leggerlo prima di inviarlo. Le email ricevute servono solo a correggere l
 <h2>Cosa non fa Sherpa</h2>
 <ul>
   <li>Non vende, non cede e non condivide i tuoi dati per pubblicità o profilazione.</li>
-  <li>Non contiene pubblicità, strumenti di analisi o SDK di tracciamento.</li>
+  <li>Non contiene pubblicità né SDK pubblicitari e non usa l'ID pubblicità; le statistiche d'uso partono solo con il tuo consenso.</li>
   <li>Non richiede un account.</li>
 </ul>
 
 <h2>I tuoi diritti</h2>
 <p>I dati sul telefono sono sotto il tuo controllo: puoi eliminarli dall'app oppure cancellare i dati dell'app o disinstallarla dalle impostazioni di Android.
-Sul server di inoltro Telegram, i dati dei contatti si cancellano rimuovendoli nella pagina Sicurezza; per cancellare anche quelli dell'installazione scrivi all'indirizzo qui sotto. In base al Regolamento UE 2016/679 (GDPR) puoi chiedere
+Sul server di inoltro Telegram, i dati dei contatti si cancellano rimuovendoli nella pagina Sicurezza; per cancellare anche quelli dell'installazione scrivi all'indirizzo qui sotto. Il consenso alle statistiche d'uso si revoca da Informazioni → Interfaccia. In base al Regolamento UE 2016/679 (GDPR) puoi chiedere
 accesso, rettifica o cancellazione dei dati che ti riguardano, opporti al trattamento e presentare reclamo al Garante per la protezione dei dati personali
 (<a href="https://www.garanteprivacy.it">garanteprivacy.it</a>). Scrivi a <a href="mailto:dadainc.android@gmail.com">dadainc.android@gmail.com</a>.</p>
 

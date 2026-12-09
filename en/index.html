@@ -28,7 +28,8 @@
 <p class="meta">Android app “Sherpa” (com.dadainc.sherpa) · updated 9 December 2026 · <a href="../" hreflang="it" lang="it">Italiano</a></p>
 
 <p>Sherpa is a free hiking app, with no ads and no account. It is designed to keep your data on your phone:
-there is no Sherpa server collecting locations, tracks or usage statistics, and the app contains no analytics or tracking tools.
+there is no Sherpa server collecting locations or tracks, and the app contains no advertising or ad-tracking tools.
+The only usage statistics, anonymous, are collected only if you agree (see below).
 This page explains what data the app uses, where it goes and how you can control it.</p>
 
 <h2>Controller and contact</h2>
@@ -59,8 +60,26 @@ IP address and the app (“Sherpa”) to the service. Requests contain only the 
   <tr><td>Photon (Komoot)</td><td>Place search and the place name of a point</td><td>The search text or the point's coordinates</td></tr>
   <tr><td>Open-Meteo</td><td>Weather</td><td>Your location, rounded to about 10 m, only if weather is turned on</td></tr>
   <tr><td>MeteoAlarm, EAWS / avalanche.report</td><td>Weather warnings and avalanche bulletins</td><td>Requests by country or region, without your location</td></tr>
+  <tr><td>Google Analytics for Firebase</td><td>Usage statistics, only with your consent</td><td>The features used and the technical data described above, never your location</td></tr>
   <tr><td>Google Play Services</td><td>Location calculation (Fused Location Provider)</td><td>Managed by Google according to the phone's location settings</td></tr>
 </table>
+
+<h2>Usage statistics (Google Analytics for Firebase)</h2>
+<p>The first time you open it, the app asks whether it may collect anonymous usage statistics. <strong>If you don't agree, nothing is sent.</strong>
+If you agree, the app sends Google Analytics for Firebase (Google Ireland Ltd.):</p>
+<ul>
+  <li>which pages you open and which features you use: starting and stopping a recording, measuring, saving and following a route, importing and sharing GPX files and images,
+    downloading offline data (type and OpenAndroMaps region), place search (only the fact that you search, not the text), map style,
+    turning on SOS, the timer and automatic sharing, creating a backup;</li>
+  <li>technical data collected by Firebase: a random installation identifier, phone model, Android and app version, language, country
+    derived from the IP address, session length and count.</li>
+</ul>
+<p>Your location, tracks, routes, place names, search text, contacts or messages are never sent. The phone's advertising ID is not collected
+and consent to advertising uses is always denied. Legal basis: your consent (Art. 6(1)(a) GDPR). The data is used only to understand which features
+are used and to improve the app; Google keeps it according to the project settings (at most 14 months) and may also process it outside the EU
+with the safeguards required by the GDPR. You can withdraw consent at any time in Info → Interface → “Anonymous usage statistics”:
+collection stops and data not yet sent is deleted from the phone.
+Google's privacy policy: <a href="https://policies.google.com/privacy">policies.google.com/privacy</a>.</p>
 
 <h2>Safety features (SOS, automatic sharing, timer)</h2>
 <p>They only work if you turn them on.</p>
@@ -92,13 +111,13 @@ and you can read it before sending. Emails received are used only to fix the err
 <h2>What Sherpa does not do</h2>
 <ul>
   <li>It does not sell, transfer or share your data for advertising or profiling.</li>
-  <li>It contains no ads, analytics tools or tracking SDKs.</li>
+  <li>It contains no ads or advertising SDKs and does not use the advertising ID; usage statistics are collected only with your consent.</li>
   <li>It does not require an account.</li>
 </ul>
 
 <h2>Your rights</h2>
 <p>The data on your phone is under your control: you can delete it in the app, or clear the app's data or uninstall it from Android settings.
-On the Telegram relay server, contacts' data is deleted by removing them on the Safety page; to also delete the installation's data, write to the address below. Under EU Regulation 2016/679 (GDPR) you can request
+On the Telegram relay server, contacts' data is deleted by removing them on the Safety page; to also delete the installation's data, write to the address below. Consent to usage statistics can be withdrawn in Info → Interface. Under EU Regulation 2016/679 (GDPR) you can request
 access to, rectification or erasure of your data, object to processing and lodge a complaint with the Italian Data Protection Authority
 (<a href="https://www.garanteprivacy.it">garanteprivacy.it</a>) or the supervisory authority of your country. Write to <a href="mailto:dadainc.android@gmail.com">dadainc.android@gmail.com</a>.</p>
 
