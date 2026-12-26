@@ -25,7 +25,7 @@
 <body>
 <main>
 <h1>Sherpa privacy policy</h1>
-<p class="meta">Android app “Sherpa” (com.dadainc.sherpa) · updated 9 December 2026 · <a href="../" hreflang="it" lang="it">Italiano</a></p>
+<p class="meta">Android app “Sherpa” (com.dadainc.sherpa) · updated 26 December 2026 · <a href="../" hreflang="it" lang="it">Italiano</a></p>
 
 <p>Sherpa is a free hiking app, with no ads and no account. It is designed to keep your data on your phone:
 there is no Sherpa server collecting locations or tracks, and the app contains no advertising or ad-tracking tools.
@@ -41,7 +41,7 @@ For any question or request about your data: <a href="mailto:dadainc.android@gma
   <li><strong>Location</strong>: used to show you on the map, record tracks, follow a route and for the safety features.
     The app uses it only while it is open or while a recording or a safety feature is active (with an always-visible notification).
     It does not request background location.</li>
-  <li><strong>Tracks, routes, statistics, gear and settings</strong>: saved in the app's internal storage.</li>
+  <li><strong>Tracks, routes, saved points, statistics, gear and settings</strong>: saved in the app's internal storage.</li>
   <li><strong>Emergency contacts</strong>: the name and number you choose, from your contacts (only the selected contact is read, with no access to the rest of your contacts) or typed in manually.</li>
   <li><strong>Downloaded maps, elevation and routing data</strong>: public files saved for use without a network.</li>
 </ul>
@@ -84,14 +84,14 @@ Google's privacy policy: <a href="https://policies.google.com/privacy">policies.
 <h2>Safety features (SOS, automatic sharing, timer)</h2>
 <p>They only work if you turn them on.</p>
 <ul>
-  <li><strong>Telegram</strong>: messages (with your location at the time of sending) go through the Sherpa relay server, hosted on Cloudflare,
+  <li><strong>Telegram</strong>: messages (with your location at the time of sending and the phone's battery level) go through the Sherpa relay server, hosted on Cloudflare,
     which delivers them via the Sherpa bot to the contacts who accepted the link. The text of the messages is not stored.
     The server stores only a random identifier of your installation, a fingerprint (hash) of its secret key, the name you entered in the app
     and, for each linked contact, their Telegram chat identifier and name. This data is used only to deliver your messages. A contact's data is
     deleted when you remove them in the app or when the contact sends <code>/stop</code> to the bot; the installation's identifier, fingerprint and name
     are kept until you ask for their deletion by writing to dadainc.android@gmail.com. To limit abuse, the server also counts the messages sent in the last hour,
     a figure that deletes itself after 2 hours. Once delivered, messages are handled by Telegram under its own terms.</li>
-  <li><strong>SMS</strong>: the app does not send SMS by itself. For SOS it opens your messaging app with the text and location already filled in: you decide whether to send it,
+  <li><strong>SMS</strong>: the app does not send SMS by itself. For SOS it opens your messaging app with the text, location and battery level already filled in: you decide whether to send it,
     from your SIM and under your carrier's terms.</li>
 </ul>
 
